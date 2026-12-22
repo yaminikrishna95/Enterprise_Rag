@@ -1,0 +1,27 @@
+filings_per_company: 3
+tickers:
+  # Chips
+  - NVDA
+  - AMD
+  - INTC
+  - QCOM
+  - AVGO
+  - MU
+  # Chip equipment
+  - AMAT
+  - LRCX
+  # Tech and cloud
+  - AAPL
+  - MSFT
+  - AMZN
+  - GOOGL
+  - META
+  - ORCL
+  # Auto
+  - TSLA
+  - F
+  - GM
+  # Retail
+  - WMT
+  - COST
+  - TGT

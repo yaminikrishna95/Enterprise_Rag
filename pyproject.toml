@@ -1,0 +1,31 @@
+[project]
+name = "enterprise-rag"
+version = "0.1.0"
+description = "Question answering over SEC 10-K filings, with citations"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx",
+    "pydantic",
+    "pydantic-settings",
+    "pyyaml",
+    "tenacity",
+]
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
