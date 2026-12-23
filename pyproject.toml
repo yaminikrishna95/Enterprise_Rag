@@ -4,7 +4,9 @@ version = "0.1.0"
 description = "Question answering over SEC 10-K filings, with citations"
 requires-python = ">=3.12"
 dependencies = [
+    "beautifulsoup4>=4.15.0",
     "httpx",
+    "lxml>=6.2.1",
     "pydantic",
     "pydantic-settings",
     "pyyaml",
